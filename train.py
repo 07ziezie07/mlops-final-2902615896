@@ -5,7 +5,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, f1_score
 from sklearn.model_selection import train_test_split
 
-BEST_PARAMS = {"n_estimators": 50, "max_depth": 2, "random_state": 42}
+BEST_PARAMS = {"n_estimators": 50, "max_depth": 10, "random_state": 42}
 COLUMNS = {
     "Air temperature [K]": "air_temp_k",
     "Process temperature [K]": "process_temp_k",
